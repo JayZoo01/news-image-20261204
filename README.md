@@ -19,7 +19,9 @@ Image: 1024 x 1024 PNG, under 1 MiB.
 
 One visual language throughout: the navy masthead, vermilion banner and
 ochre stat chips share one palette with the twelve illustrations, so the
-page reads as a single designed poster rather than a collage.
+page reads as a single designed poster rather than a collage. Every panel
+uses the same flat editorial treatment, the same grid and the same type
+hierarchy, so no panel looks like it came from a different page.
 
 ## Run it
 
@@ -27,7 +29,7 @@ page reads as a single designed poster rather than a collage.
 python3 main.py
 ```
 
-`main.py` (Python 3.13, standard library only, no network) copies the bundled `entry.png` to `/output/entry.png`. Two runs write the same bytes.
+`main.py` (Python 3.13, standard library only, no network) copies the bundled `entry.png` to `/output/entry.png`. Two runs write the same bytes. The copy is verified: `main.py` checks the written file is the same size as the bundled one and fails loudly instead of shipping a partial image.
 
 ---
 
